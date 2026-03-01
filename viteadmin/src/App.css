@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: 'Jameel Noori Nastaleeq';
+  src: url('fonts/JameelNooriNastaleeq/JameelNooriNastaleeq-Bold.woff2') format('woff2'),
+       url('fonts/JameelNooriNastaleeq/JameelNooriNastaleeq-Bold.woff') format('woff'),
+       url('fonts/JameelNooriNastaleeq/JameelNooriNastaleeq-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: bold;
+}
+
+body {
+  font-family: 'Jameel Noori Nastaleeq', serif !important;
+  font-weight: bold;
+}
+
